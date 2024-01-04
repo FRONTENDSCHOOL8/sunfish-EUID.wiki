@@ -8,6 +8,8 @@
 
 <br />
 
+[스프린트 회고]()
+
 ### - 조장: 지수([jsweetpotato](https://github.com/jsweetpotato))
 
 ### - 조원: 종연([jykim29](https://github.com/jykim29))
