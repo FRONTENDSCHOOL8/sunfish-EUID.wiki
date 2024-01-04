@@ -8,7 +8,7 @@
 
 <br />
 
-[스프린트 회고]()
+# [스프린트 회고 - 바로가기](https://github.com/FRONTENDSCHOOL8/sunfish-EUID/milestone/3) 
 
 ### - 조장: 지수([jsweetpotato](https://github.com/jsweetpotato))
 
